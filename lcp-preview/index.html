@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Life Continuity Platform (LCP) - App Preview</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="logo">LCP</div>
+          <div>
+            <h1>Life Continuity Platform</h1>
+            <p>Secure life-continuity preview</p>
+          </div>
+        </div>
+        <div class="sidebar-section">
+          <p class="section-label">Preview Pages</p>
+          <nav class="nav">
+            <button class="nav-link active" data-target="landing">Overview</button>
+            <button class="nav-link" data-target="onboarding">Onboarding</button>
+            <button class="nav-link" data-target="dashboard">Dashboard</button>
+            <button class="nav-link" data-target="vault">Vault</button>
+            <button class="nav-link" data-target="assets">Assets</button>
+            <button class="nav-link" data-target="digital">Digital Accounts</button>
+            <button class="nav-link" data-target="trusted">Trusted People</button>
+            <button class="nav-link" data-target="legal">Legal Documents</button>
+            <button class="nav-link" data-target="rules">Rules & Triggers</button>
+            <button class="nav-link" data-target="monitoring">Monitoring</button>
+            <button class="nav-link" data-target="notifications">Notifications</button>
+            <button class="nav-link" data-target="disclosure">Disclosure Review</button>
+            <button class="nav-link" data-target="admin">Admin Console</button>
+            <button class="nav-link" data-target="audit">Audit Log</button>
+            <button class="nav-link" data-target="settings">Settings</button>
+            <button class="nav-link" data-target="about">Legal / About</button>
+          </nav>
+        </div>
+        <div class="sidebar-footer">
+          <p class="caption">Core Value Statement</p>
+          <p class="value-statement">
+            A secure, rules-driven system that preserves user intent and
+            continuity during life interruptions without replacing legal
+            instruments.
+          </p>
+        </div>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <div>
+            <h2>Life Continuity Platform (LCP)</h2>
+            <p class="subtitle">
+              Preview of all pages, flows, and required disclaimers.
+            </p>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost">Invite Trusted Contact</button>
+            <button class="primary">Start Check-In</button>
+          </div>
+        </header>
+
+        <section id="landing" class="page active">
+          <div class="hero">
+            <div>
+              <p class="eyebrow">Product Purpose</p>
+              <h3>Continuity for life interruptions</h3>
+              <p class="lead">
+                Securely store critical personal, financial, legal, and digital
+                information, monitor life signals, and release pre-authorized
+                access only after verified inactivity or incapacity.
+              </p>
+              <div class="pill-row">
+                <span class="pill">Zero-knowledge encryption</span>
+                <span class="pill">Rules-driven disclosure</span>
+                <span class="pill">Immutable audit trail</span>
+              </div>
+              <div class="cta-row">
+                <button class="primary">Create Vault</button>
+                <button class="ghost">View Security Model</button>
+              </div>
+            </div>
+            <div class="card stack">
+              <h4>System Architecture</h4>
+              <ul class="architecture">
+                <li>Frontend (Web + Mobile)</li>
+                <li>API Gateway</li>
+                <li>Identity & Access Control</li>
+                <li>Encrypted Vault Service</li>
+                <li>Rules & Trigger Engine</li>
+                <li>Notification / Escalation Service</li>
+              </ul>
+              <div class="info-box">
+                <p class="strong">Security Rules</p>
+                <ul>
+                  <li>Platform cannot read user data</li>
+                  <li>Encryption keys split (user + conditional)</li>
+                  <li>Time-limited access tokens</li>
+                  <li>Immutable audit logs</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="card info-banner">
+            <h4>Not a Will</h4>
+            <p>
+              This platform is not a will and does not replace or supersede a
+              will. It does not provide legal advice or execute legal transfers.
+              It only stores information and releases pre-authorized access after
+              verified triggers.
+            </p>
+          </div>
+
+          <div class="grid three">
+            <div class="card">
+              <h4>Secure Digital Vault</h4>
+              <p>
+                End-to-end encryption with user-controlled keys and conditional
+                release controls.
+              </p>
+              <ul class="inline-list">
+                <li>Assets</li>
+                <li>Documents</li>
+                <li>Digital accounts</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Rules & Triggers</h4>
+              <p>
+                Configure inactivity thresholds, evidence requirements, and
+                multi-party confirmations.
+              </p>
+              <ul class="inline-list">
+                <li>Check-ins</li>
+                <li>Escalation timers</li>
+                <li>Disclosure scope</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Controlled Disclosure</h4>
+              <p>
+                Access is released only after verified triggers with audit trails.
+              </p>
+              <ul class="inline-list">
+                <li>Read-only by default</li>
+                <li>Role-based access</li>
+                <li>Admin approval</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="onboarding" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Onboarding</h3>
+              <p>Step-by-step setup for the primary user (Owner).</p>
+            </div>
+            <span class="badge warning">Disclaimer required</span>
+          </div>
+
+          <div class="card info-banner">
+            <h4>Required Disclaimer (shown during onboarding)</h4>
+            <p>
+              This platform does not create, replace, override, or supersede a
+              Will. It is not a law firm, trustee, or financial institution, and
+              does not provide legal advice. It does not automatically execute
+              legal transfers. It is a secure system for storing information and
+              releasing pre-authorized access only after verified triggers.
+            </p>
+          </div>
+
+          <div class="grid two">
+            <div class="card">
+              <h4>Step 1: Profile & Jurisdiction</h4>
+              <ul>
+                <li>Legal name and jurisdiction</li>
+                <li>Emergency contact preferences</li>
+                <li>Preferred verification methods</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Step 2: Security Setup</h4>
+              <ul>
+                <li>Multi-factor authentication</li>
+                <li>Encryption key split</li>
+                <li>Recovery kit download</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Step 3: Life Signals</h4>
+              <ul>
+                <li>Check-in schedule</li>
+                <li>Trusted contact confirmations</li>
+                <li>Grace period settings</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Step 4: Vault Starter Pack</h4>
+              <ul>
+                <li>Import assets</li>
+                <li>Upload legal documents</li>
+                <li>Define initial access rules</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="dashboard" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Owner Dashboard</h3>
+              <p>Real-time status for life signals and vault readiness.</p>
+            </div>
+            <div class="status-row">
+              <span class="badge success">All check-ins current</span>
+              <span class="badge neutral">Next check-in: 11 days</span>
+            </div>
+          </div>
+
+          <div class="grid three">
+            <div class="card">
+              <h4>Vault Health</h4>
+              <p class="metric">92% complete</p>
+              <ul class="muted-list">
+                <li>Assets: 8</li>
+                <li>Digital accounts: 14</li>
+                <li>Legal docs: 3</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Trusted People</h4>
+              <p class="metric">5 total</p>
+              <ul class="muted-list">
+                <li>2 Trusted Contacts</li>
+                <li>1 Executor</li>
+                <li>2 Legal Advisors</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Trigger Readiness</h4>
+              <p class="metric">Configured</p>
+              <ul class="muted-list">
+                <li>Inactivity: 60 days</li>
+                <li>2 confirmations required</li>
+                <li>Admin review enabled</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="card">
+            <h4>Activity Signals</h4>
+            <div class="signal-row">
+              <div>
+                <p class="strong">Biweekly check-in</p>
+                <p class="caption">Last confirmed: 2 days ago</p>
+              </div>
+              <span class="badge success">Verified</span>
+            </div>
+            <div class="signal-row">
+              <div>
+                <p class="strong">Trusted Contact Ping</p>
+                <p class="caption">Next ping scheduled in 8 days</p>
+              </div>
+              <span class="badge neutral">Scheduled</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="vault" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Secure Digital Vault</h3>
+              <p>Zero-knowledge encrypted storage for critical information.</p>
+            </div>
+            <button class="primary">Add to Vault</button>
+          </div>
+
+          <div class="grid two">
+            <div class="card">
+              <h4>Vault Categories</h4>
+              <ul class="category-list">
+                <li>
+                  <span>Financial Assets</span>
+                  <span class="badge neutral">4 items</span>
+                </li>
+                <li>
+                  <span>Property & Titles</span>
+                  <span class="badge neutral">2 items</span>
+                </li>
+                <li>
+                  <span>Insurance Policies</span>
+                  <span class="badge neutral">3 items</span>
+                </li>
+                <li>
+                  <span>Digital Accounts</span>
+                  <span class="badge neutral">14 items</span>
+                </li>
+                <li>
+                  <span>Emergency Instructions</span>
+                  <span class="badge neutral">5 items</span>
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Access Rules Snapshot</h4>
+              <ul class="rules-list">
+                <li>
+                  <span>Inactivity trigger</span>
+                  <span class="badge success">Enabled</span>
+                </li>
+                <li>
+                  <span>Executor read-only</span>
+                  <span class="badge neutral">Default</span>
+                </li>
+                <li>
+                  <span>Legal advisor scope</span>
+                  <span class="badge neutral">Documents only</span>
+                </li>
+                <li>
+                  <span>Admin approval</span>
+                  <span class="badge success">Required</span>
+                </li>
+              </ul>
+              <button class="ghost full">Update Access Rules</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="assets" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Assets</h3>
+              <p>Structured catalog of financial and physical assets.</p>
+            </div>
+            <button class="primary">Add Asset</button>
+          </div>
+          <div class="table">
+            <div class="table-row header">
+              <span>Category</span>
+              <span>Description</span>
+              <span>Beneficiary</span>
+              <span>Access Rule</span>
+              <span>Status</span>
+            </div>
+            <div class="table-row">
+              <span>Investment Account</span>
+              <span>Primary brokerage account</span>
+              <span>Alex Morgan</span>
+              <span>Executor + Legal Advisor</span>
+              <span class="badge success">Verified</span>
+            </div>
+            <div class="table-row">
+              <span>Property Title</span>
+              <span>Primary residence</span>
+              <span>Family Trust</span>
+              <span>Executor only</span>
+              <span class="badge neutral">Pending review</span>
+            </div>
+            <div class="table-row">
+              <span>Insurance Policy</span>
+              <span>Life policy #5032</span>
+              <span>Casey Lee</span>
+              <span>Legal Advisor</span>
+              <span class="badge success">Verified</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="digital" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Digital Accounts</h3>
+              <p>Credentials and guidance for digital platforms.</p>
+            </div>
+            <button class="primary">Add Digital Account</button>
+          </div>
+          <div class="grid two">
+            <div class="card">
+              <h4>Account List</h4>
+              <ul class="item-list">
+                <li>
+                  <div>
+                    <p class="strong">Primary Email</p>
+                    <p class="caption">Category: Communication</p>
+                  </div>
+                  <span class="badge success">Ready</span>
+                </li>
+                <li>
+                  <div>
+                    <p class="strong">Cloud Storage</p>
+                    <p class="caption">Category: Storage</p>
+                  </div>
+                  <span class="badge neutral">Needs update</span>
+                </li>
+                <li>
+                  <div>
+                    <p class="strong">Social Profile</p>
+                    <p class="caption">Category: Social</p>
+                  </div>
+                  <span class="badge success">Ready</span>
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Account Detail</h4>
+              <p class="caption">Example for "Cloud Storage"</p>
+              <ul class="detail-list">
+                <li><span>Instructions</span><span>Archive and share documents</span></li>
+                <li><span>Notes</span><span>Use recovery code in vault</span></li>
+                <li><span>Access scope</span><span>Executor + Legal Advisor</span></li>
+                <li><span>Last review</span><span>3 months ago</span></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="trusted" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Trusted People</h3>
+              <p>Assign roles and permissions for trusted contacts and advisors.</p>
+            </div>
+            <button class="primary">Add Trusted Person</button>
+          </div>
+          <div class="grid two">
+            <div class="card">
+              <h4>Roles & Permissions</h4>
+              <ul class="muted-list">
+                <li><strong>Owner:</strong> Full control, can revoke anytime.</li>
+                <li>
+                  <strong>Trusted Contact:</strong> Can raise concern and confirm
+                  inactivity, cannot view vault.
+                </li>
+                <li>
+                  <strong>Executor / Legal Advisor:</strong> Receives access only
+                  after trigger, read-only by default.
+                </li>
+                <li>
+                  <strong>Admin:</strong> Cannot view encrypted content, only
+                  verifies evidence and maintains audit logs.
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Trusted People List</h4>
+              <ul class="item-list">
+                <li>
+                  <div>
+                    <p class="strong">Jordan Patel</p>
+                    <p class="caption">Trusted Contact</p>
+                  </div>
+                  <span class="badge success">Verified</span>
+                </li>
+                <li>
+                  <div>
+                    <p class="strong">Alex Morgan</p>
+                    <p class="caption">Executor</p>
+                  </div>
+                  <span class="badge neutral">Pending ID</span>
+                </li>
+                <li>
+                  <div>
+                    <p class="strong">Lee & Co. Law</p>
+                    <p class="caption">Legal Advisor</p>
+                  </div>
+                  <span class="badge success">Verified</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="legal" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Legal Documents</h3>
+              <p>Upload and manage wills, POA, and directives.</p>
+            </div>
+            <button class="primary">Upload Document</button>
+          </div>
+          <div class="grid two">
+            <div class="card">
+              <h4>Document Library</h4>
+              <ul class="item-list">
+                <li>
+                  <div>
+                    <p class="strong">Last Will and Testament</p>
+                    <p class="caption">Review date: 2025-06-15</p>
+                  </div>
+                  <span class="badge success">Stored</span>
+                </li>
+                <li>
+                  <div>
+                    <p class="strong">Power of Attorney</p>
+                    <p class="caption">Review date: 2024-12-01</p>
+                  </div>
+                  <span class="badge neutral">Update due</span>
+                </li>
+                <li>
+                  <div>
+                    <p class="strong">Healthcare Directive</p>
+                    <p class="caption">Review date: 2025-09-30</p>
+                  </div>
+                  <span class="badge success">Stored</span>
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Review Checklist</h4>
+              <ul>
+                <li>Document type, upload, and notes</li>
+                <li>Assign access scope and expiration review date</li>
+                <li>Verify identity of legal advisor</li>
+              </ul>
+              <button class="ghost full">Schedule Review Reminder</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="rules" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Rules & Trigger Engine</h3>
+              <p>Configure inactivity triggers and evidence requirements.</p>
+            </div>
+            <button class="primary">Create Trigger</button>
+          </div>
+          <div class="grid two">
+            <div class="card">
+              <h4>Active Triggers</h4>
+              <ul class="item-list">
+                <li>
+                  <div>
+                    <p class="strong">Inactivity 60 days</p>
+                    <p class="caption">Requires 2 trusted confirmations</p>
+                  </div>
+                  <span class="badge success">Enabled</span>
+                </li>
+                <li>
+                  <div>
+                    <p class="strong">Medical incapacity event</p>
+                    <p class="caption">Requires document upload + admin review</p>
+                  </div>
+                  <span class="badge neutral">Draft</span>
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Disclosure Rules</h4>
+              <ul class="detail-list">
+                <li><span>Release window</span><span>72 hours</span></li>
+                <li><span>Admin approval</span><span>Required</span></li>
+                <li><span>Access type</span><span>Read-only by default</span></li>
+                <li><span>Token expiry</span><span>7 days</span></li>
+              </ul>
+              <button class="ghost full">Edit Rules</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="monitoring" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Life Signals Monitoring</h3>
+              <p>Track check-ins, device signals, and confirmations.</p>
+            </div>
+            <button class="primary">Send Check-In</button>
+          </div>
+          <div class="grid two">
+            <div class="card">
+              <h4>Check-In Schedule</h4>
+              <ul class="detail-list">
+                <li><span>Frequency</span><span>Every 14 days</span></li>
+                <li><span>Grace period</span><span>7 days</span></li>
+                <li><span>Escalation</span><span>Trusted contacts + Admin</span></li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Signal History</h4>
+              <ul class="item-list">
+                <li>
+                  <div>
+                    <p class="strong">Biweekly check-in</p>
+                    <p class="caption">Completed 2 days ago</p>
+                  </div>
+                  <span class="badge success">Verified</span>
+                </li>
+                <li>
+                  <div>
+                    <p class="strong">Trusted contact ping</p>
+                    <p class="caption">Response received 6 days ago</p>
+                  </div>
+                  <span class="badge success">Verified</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="notifications" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Notification & Escalation</h3>
+              <p>Automated alerts, escalation paths, and messaging.</p>
+            </div>
+            <button class="primary">Configure Channels</button>
+          </div>
+          <div class="grid three">
+            <div class="card">
+              <h4>Channels</h4>
+              <ul class="muted-list">
+                <li>Email + SMS</li>
+                <li>Trusted contact push</li>
+                <li>Escalation notices</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Escalation Timeline</h4>
+              <ul class="timeline">
+                <li><span>Day 0</span>Owner check-in request</li>
+                <li><span>Day 7</span>Reminder + contact ping</li>
+                <li><span>Day 21</span>Admin review initiated</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Message Templates</h4>
+              <p class="caption">
+                Trusted contacts receive only status prompts, never vault data.
+              </p>
+              <button class="ghost full">Edit Templates</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="disclosure" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Disclosure Review & Confirmation</h3>
+              <p>Review evidence and confirm release of access.</p>
+            </div>
+            <span class="badge warning">Disclaimer required</span>
+          </div>
+          <div class="card info-banner">
+            <h4>Required Disclaimer (before disclosure confirmation)</h4>
+            <p>
+              This platform does not create, replace, override, or supersede a
+              Will, and does not provide legal advice. It only releases
+              pre-authorized information after verified triggers. It does not
+              automatically execute legal transfers.
+            </p>
+          </div>
+          <div class="grid two">
+            <div class="card">
+              <h4>Trigger Evidence</h4>
+              <ul class="item-list">
+                <li>
+                  <div>
+                    <p class="strong">Inactivity period reached</p>
+                    <p class="caption">No check-in for 60 days</p>
+                  </div>
+                  <span class="badge success">Verified</span>
+                </li>
+                <li>
+                  <div>
+                    <p class="strong">Trusted confirmations</p>
+                    <p class="caption">2 of 2 received</p>
+                  </div>
+                  <span class="badge success">Verified</span>
+                </li>
+                <li>
+                  <div>
+                    <p class="strong">Admin review</p>
+                    <p class="caption">Pending approval</p>
+                  </div>
+                  <span class="badge neutral">Pending</span>
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Disclosure Scope</h4>
+              <ul class="detail-list">
+                <li><span>Recipient</span><span>Alex Morgan (Executor)</span></li>
+                <li><span>Scope</span><span>Assets + Documents</span></li>
+                <li><span>Access type</span><span>Read-only</span></li>
+                <li><span>Token expires</span><span>7 days</span></li>
+              </ul>
+              <button class="primary full">Confirm Disclosure</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="admin" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Admin Console</h3>
+              <p>Verify evidence, approve or deny disclosures, audit activity.</p>
+            </div>
+            <span class="badge neutral">No vault access</span>
+          </div>
+          <div class="grid two">
+            <div class="card">
+              <h4>Pending Reviews</h4>
+              <ul class="item-list">
+                <li>
+                  <div>
+                    <p class="strong">Inactivity trigger #204</p>
+                    <p class="caption">Awaiting admin approval</p>
+                  </div>
+                  <span class="badge warning">Review</span>
+                </li>
+                <li>
+                  <div>
+                    <p class="strong">Medical event #198</p>
+                    <p class="caption">Evidence upload incomplete</p>
+                  </div>
+                  <span class="badge neutral">Hold</span>
+                </li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Allowed Actions</h4>
+              <ul class="muted-list">
+                <li>Verify trigger evidence</li>
+                <li>Approve or deny disclosure</li>
+                <li>Maintain audit logs</li>
+                <li>No access to encrypted content</li>
+              </ul>
+              <button class="ghost full">Open Review Panel</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="audit" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Immutable Audit Log</h3>
+              <p>Every action is recorded with cryptographic integrity.</p>
+            </div>
+            <button class="ghost">Export Log</button>
+          </div>
+          <div class="table">
+            <div class="table-row header">
+              <span>Timestamp</span>
+              <span>Actor</span>
+              <span>Action</span>
+              <span>Outcome</span>
+              <span>Hash</span>
+            </div>
+            <div class="table-row">
+              <span>2026-01-18 09:12</span>
+              <span>Owner</span>
+              <span>Updated trigger rule</span>
+              <span>Success</span>
+              <span class="mono">9f2b...a7d1</span>
+            </div>
+            <div class="table-row">
+              <span>2026-01-20 13:44</span>
+              <span>Trusted Contact</span>
+              <span>Submitted inactivity concern</span>
+              <span>Queued</span>
+              <span class="mono">4be1...01ac</span>
+            </div>
+            <div class="table-row">
+              <span>2026-01-24 18:03</span>
+              <span>Admin</span>
+              <span>Reviewed evidence</span>
+              <span>Pending</span>
+              <span class="mono">a4de...c91f</span>
+            </div>
+          </div>
+        </section>
+
+        <section id="settings" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Settings & Security</h3>
+              <p>Manage encryption keys, identity verification, and access.</p>
+            </div>
+            <button class="primary">Update Security</button>
+          </div>
+          <div class="grid two">
+            <div class="card">
+              <h4>Security Controls</h4>
+              <ul class="muted-list">
+                <li>Multi-factor authentication</li>
+                <li>Key rotation schedule</li>
+                <li>Time-limited access tokens</li>
+                <li>Device verification</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>Access Policies</h4>
+              <ul class="detail-list">
+                <li><span>Default access</span><span>Read-only</span></li>
+                <li><span>Emergency pause</span><span>Enabled</span></li>
+                <li><span>Revocation window</span><span>48 hours</span></li>
+                <li><span>Key escrow</span><span>Conditional only</span></li>
+              </ul>
+              <button class="ghost full">Pause Disclosures</button>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="page">
+          <div class="page-header">
+            <div>
+              <h3>Legal / About</h3>
+              <p>Non-negotiable disclosures and compliance notes.</p>
+            </div>
+            <span class="badge warning">Disclaimer required</span>
+          </div>
+          <div class="card info-banner">
+            <h4>Required Disclaimer</h4>
+            <p>
+              This platform does not create, replace, override, or supersede a
+              Will. It is not a law firm, trustee, or financial institution, and
+              does not provide legal advice. It does not automatically execute
+              legal transfers. It supports, but does not replace, wills, power of
+              attorney, and legal documents. The platform cannot read user data
+              and only releases pre-authorized access after verified triggers.
+            </p>
+          </div>
+          <div class="grid two">
+            <div class="card">
+              <h4>What this is</h4>
+              <ul class="muted-list">
+                <li>Secure vault for critical information</li>
+                <li>Rules-driven continuity plan</li>
+                <li>Trigger-based disclosure controls</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h4>What this is not</h4>
+              <ul class="muted-list">
+                <li>Not a will or legal transfer engine</li>
+                <li>Not a trustee or financial institution</li>
+                <li>Not a provider of legal advice</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
